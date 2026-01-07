@@ -1,0 +1,15 @@
+<!-- Placeholder OG Image -->
+<!-- Replace this with a professionally designed 1200x630px image -->
+<!-- For now, this is a simple SVG placeholder -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#f0fdf4;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#dcfce7;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <text x="600" y="250" font-family="Inter, Arial, sans-serif" font-size="80" font-weight="bold" fill="#22c55e" text-anchor="middle">GoGreen</text>
+  <text x="600" y="350" font-family="Inter, Arial, sans-serif" font-size="36" fill="#166534" text-anchor="middle">Connecting waste to value in Uzbekistan</text>
+  <text x="600" y="450" font-family="Inter, Arial, sans-serif" font-size="28" fill="#16a34a" text-anchor="middle">Transparent • Verified • Traceable</text>
+</svg>

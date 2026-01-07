@@ -1,0 +1,161 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Section from '../components/Section.astro';
+import FeatureCard from '../components/FeatureCard.astro';
+import Button from '../components/Button.astro';
+import { brand } from '../config/brand';
+---
+
+<BaseLayout 
+  title="For Business"
+  description="Transform your waste management with GoGreen. Transparent pricing, verified partners, and ESG reporting for factories, shops, and enterprises."
+>
+  <!-- Hero -->
+  <section class="bg-gradient-to-b from-brand-50 to-white py-16 md:py-20">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+      <h1 class="text-4xl md:text-5xl font-bold text-neutral-900 mb-4">
+        For Business
+      </h1>
+      <p class="text-xl text-neutral-600">
+        Modern waste management for factories, retail, hospitality, and offices
+      </p>
+    </div>
+  </section>
+
+  <!-- Pain Points & Solutions -->
+  <Section title="Common Challenges We Solve" class="bg-white">
+    <div class="grid md:grid-cols-2 gap-8 max-w-5xl mx-auto">
+      <div class="bg-red-50 border border-red-200 rounded-lg p-6">
+        <h3 class="text-lg font-semibold text-red-900 mb-2">❌ Before</h3>
+        <ul class="space-y-2 text-neutral-700">
+          <li>• Unclear pricing and hidden costs</li>
+          <li>• Unreliable collection schedules</li>
+          <li>• No visibility after pickup</li>
+          <li>• Difficult to prove ESG compliance</li>
+          <li>• Time-consuming negotiations</li>
+          <li>• Unverified service providers</li>
+        </ul>
+      </div>
+      <div class="bg-green-50 border border-green-200 rounded-lg p-6">
+        <h3 class="text-lg font-semibold text-green-900 mb-2">✓ With {brand.brandName}</h3>
+        <ul class="space-y-2 text-neutral-700">
+          <li>• Transparent market-based pricing</li>
+          <li>• Scheduled pickups you control</li>
+          <li>• Full traceability from door to recycler</li>
+          <li>• Automated ESG reports</li>
+          <li>• Digital workflow, less admin time</li>
+          <li>• All partners verified and rated</li>
+        </ul>
+      </div>
+    </div>
+  </Section>
+
+  <!-- Material Types -->
+  <Section title="Materials We Handle" class="bg-neutral-50">
+    <div class="grid md:grid-cols-3 gap-6">
+      <FeatureCard
+        icon="🧴"
+        title="Plastic"
+        description="PET bottles, HDPE containers, plastic film, industrial plastic scrap. Sorted by resin type for maximum value."
+        iconBg="bg-blue-100"
+      />
+      <FeatureCard
+        icon="📄"
+        title="Paper & Cardboard"
+        description="Office paper, corrugated cardboard, newspapers, packaging materials. Baled for efficient transport."
+        iconBg="bg-yellow-100"
+      />
+      <FeatureCard
+        icon="⚙️"
+        title="Metals"
+        description="Aluminum cans, steel scrap, copper wire, mixed metals from manufacturing. Ferrous and non-ferrous separated."
+        iconBg="bg-neutral-300"
+      />
+      <FeatureCard
+        icon="🪟"
+        title="Glass"
+        description="Bottles, jars, flat glass, mixed glass cullet. Sorted by color for recycling efficiency."
+        iconBg="bg-cyan-100"
+      />
+      <FeatureCard
+        icon="💻"
+        title="E-Waste"
+        description="Computers, phones, printers, cables, circuit boards. Handled by certified e-waste recyclers for safe processing."
+        iconBg="bg-purple-100"
+      />
+      <FeatureCard
+        icon="👕"
+        title="Textiles"
+        description="Fabric scraps from manufacturing, used clothing, industrial textiles. Options for reuse and fiber recycling."
+        iconBg="bg-pink-100"
+      />
+    </div>
+  </Section>
+
+  <!-- Use Cases -->
+  <Section title="Who Benefits" class="bg-white">
+    <div class="space-y-8 max-w-4xl mx-auto">
+      <div class="border-l-4 border-brand-600 pl-6">
+        <h3 class="text-xl font-semibold text-neutral-900 mb-2">🏭 Manufacturing & Factories</h3>
+        <p class="text-neutral-700">
+          Reduce production waste costs. Get competitive rates for scrap materials. 
+          Track disposal for ISO 14001 compliance and environmental audits.
+        </p>
+      </div>
+      <div class="border-l-4 border-brand-600 pl-6">
+        <h3 class="text-xl font-semibold text-neutral-900 mb-2">🏬 Retail & Supermarkets</h3>
+        <p class="text-neutral-700">
+          Manage packaging waste from deliveries. Schedule pickups that don't disrupt store hours. 
+          Meet corporate sustainability goals with documented recycling rates.
+        </p>
+      </div>
+      <div class="border-l-4 border-brand-600 pl-6">
+        <h3 class="text-xl font-semibold text-neutral-900 mb-2">🏨 Hotels & Hospitality</h3>
+        <p class="text-neutral-700">
+          Handle mixed waste streams (plastic, glass, paper). Support green certifications. 
+          Provide guests with transparent sustainability practices.
+        </p>
+      </div>
+      <div class="border-l-4 border-brand-600 pl-6">
+        <h3 class="text-xl font-semibold text-neutral-900 mb-2">🏢 Offices & Commercial Buildings</h3>
+        <p class="text-neutral-700">
+          Simplify recycling programs. Reduce landfill waste and disposal costs. 
+          Generate ESG data for stakeholder reporting and investor relations.
+        </p>
+      </div>
+    </div>
+  </Section>
+
+  <!-- How to Start -->
+  <Section title="Getting Started" class="bg-brand-50">
+    <div class="max-w-3xl mx-auto">
+      <ol class="space-y-4 text-lg text-neutral-700">
+        <li class="flex gap-3">
+          <span class="font-bold text-brand-600">1.</span>
+          <span>Register your business and verify credentials</span>
+        </li>
+        <li class="flex gap-3">
+          <span class="font-bold text-brand-600">2.</span>
+          <span>List your first batch of recyclable materials</span>
+        </li>
+        <li class="flex gap-3">
+          <span class="font-bold text-brand-600">3.</span>
+          <span>Review offers from verified collectors</span>
+        </li>
+        <li class="flex gap-3">
+          <span class="font-bold text-brand-600">4.</span>
+          <span>Schedule pickup and track progress</span>
+        </li>
+        <li class="flex gap-3">
+          <span class="font-bold text-brand-600">5.</span>
+          <span>Access reports for compliance and ESG tracking</span>
+        </li>
+      </ol>
+      <div class="mt-10 text-center">
+        <Button href="/contact" variant="primary" size="lg">
+          Join as a Business
+        </Button>
+      </div>
+    </div>
+  </Section>
+</BaseLayout>

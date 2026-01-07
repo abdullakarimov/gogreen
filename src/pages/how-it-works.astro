@@ -1,0 +1,168 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Section from '../components/Section.astro';
+import Button from '../components/Button.astro';
+import { brand } from '../config/brand';
+---
+
+<BaseLayout 
+  title="How It Works"
+  description="Learn how GoGreen connects waste generators with recyclers through our transparent marketplace platform."
+>
+  <!-- Hero -->
+  <section class="bg-gradient-to-b from-brand-50 to-white py-16 md:py-20">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+      <h1 class="text-4xl md:text-5xl font-bold text-neutral-900 mb-4">
+        How It Works
+      </h1>
+      <p class="text-xl text-neutral-600">
+        Six simple steps to turn your waste into value through our circular economy platform
+      </p>
+    </div>
+  </section>
+
+  <!-- Detailed Steps -->
+  <Section title="The Complete Process" class="bg-white">
+    <div class="max-w-4xl mx-auto">
+      <div class="space-y-12">
+        <!-- Step 1 -->
+        <div class="flex gap-6">
+          <div class="flex-shrink-0">
+            <div class="w-12 h-12 bg-brand-600 text-white rounded-full flex items-center justify-center font-bold text-lg">
+              1
+            </div>
+          </div>
+          <div>
+            <h3 class="text-2xl font-semibold text-neutral-900 mb-3">Create Your Account</h3>
+            <p class="text-neutral-700 mb-2">
+              Sign up as a waste generator, collector, or recycler. Verify your business credentials 
+              and complete your profile with service areas and certifications.
+            </p>
+            <p class="text-sm text-neutral-500 italic">
+              (Uzbek: Ro'yxatdan o'tish — register your business)
+            </p>
+          </div>
+        </div>
+
+        <!-- Step 2 -->
+        <div class="flex gap-6">
+          <div class="flex-shrink-0">
+            <div class="w-12 h-12 bg-brand-600 text-white rounded-full flex items-center justify-center font-bold text-lg">
+              2
+            </div>
+          </div>
+          <div>
+            <h3 class="text-2xl font-semibold text-neutral-900 mb-3">List Your Materials</h3>
+            <p class="text-neutral-700 mb-2">
+              Post available recyclable waste (chiqindi): type, estimated weight, location, preferred pickup schedule. 
+              Add photos for better accuracy. Set your expected price or accept offers.
+            </p>
+            <p class="text-sm text-neutral-500 italic">
+              Supported materials: plastic, paper/cardboard, metal, glass, e-waste, textiles
+            </p>
+          </div>
+        </div>
+
+        <!-- Step 3 -->
+        <div class="flex gap-6">
+          <div class="flex-shrink-0">
+            <div class="w-12 h-12 bg-brand-600 text-white rounded-full flex items-center justify-center font-bold text-lg">
+              3
+            </div>
+          </div>
+          <div>
+            <h3 class="text-2xl font-semibold text-neutral-900 mb-3">Receive Offers</h3>
+            <p class="text-neutral-700 mb-2">
+              Verified collectors and transporters submit pickup proposals with pricing, schedule, 
+              and terms. Compare offers side-by-side. Check partner ratings and past performance.
+            </p>
+          </div>
+        </div>
+
+        <!-- Step 4 -->
+        <div class="flex gap-6">
+          <div class="flex-shrink-0">
+            <div class="w-12 h-12 bg-brand-600 text-white rounded-full flex items-center justify-center font-bold text-lg">
+              4
+            </div>
+          </div>
+          <div>
+            <h3 class="text-2xl font-semibold text-neutral-900 mb-3">Schedule Pickup</h3>
+            <p class="text-neutral-700 mb-2">
+              Accept an offer and confirm collection date/time. Both parties receive notifications. 
+              Collector arrives with proper transport, weighs materials on-site, and confirms quantity.
+            </p>
+            <p class="text-sm text-neutral-500 italic">
+              (Qayta ishlash — recycling process begins)
+            </p>
+          </div>
+        </div>
+
+        <!-- Step 5 -->
+        <div class="flex gap-6">
+          <div class="flex-shrink-0">
+            <div class="w-12 h-12 bg-brand-600 text-white rounded-full flex items-center justify-center font-bold text-lg">
+              5
+            </div>
+          </div>
+          <div>
+            <h3 class="text-2xl font-semibold text-neutral-900 mb-3">Track & Trace</h3>
+            <p class="text-neutral-700 mb-2">
+              Materials move through the supply chain with digital tracking. See when waste reaches 
+              sorting facilities, recyclers, and final processors. Full transparency for audits.
+            </p>
+          </div>
+        </div>
+
+        <!-- Step 6 -->
+        <div class="flex gap-6">
+          <div class="flex-shrink-0">
+            <div class="w-12 h-12 bg-brand-600 text-white rounded-full flex items-center justify-center font-bold text-lg">
+              6
+            </div>
+          </div>
+          <div>
+            <h3 class="text-2xl font-semibold text-neutral-900 mb-3">Complete & Report</h3>
+            <p class="text-neutral-700 mb-2">
+              Payment processed according to agreed terms. Both parties rate the transaction. 
+              Download ESG reports showing diverted waste tonnage, CO₂ savings, and circular economy impact.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </Section>
+
+  <!-- Circular Economy Concept -->
+  <Section title="The Circular Economy" class="bg-neutral-50">
+    <div class="max-w-3xl mx-auto text-center">
+      <p class="text-lg text-neutral-700 mb-6">
+        Traditional waste management is linear: produce → use → discard. A circular economy keeps materials 
+        in use as long as possible, extracting maximum value and regenerating products at the end of their life.
+      </p>
+      <p class="text-lg text-neutral-700 mb-6">
+        {brand.brandName} enables this cycle by connecting all stakeholders—from waste generators to recyclers—on 
+        one transparent platform. Together, we reduce landfill waste, lower raw material extraction, 
+        and support sustainable business practices.
+      </p>
+      <p class="text-base text-neutral-600 italic">
+        In Uzbek: "Aylanma iqtisodiyot" — a system where waste becomes resource.
+      </p>
+    </div>
+  </Section>
+
+  <!-- CTA -->
+  <section class="bg-brand-600 py-16">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+      <h2 class="text-3xl md:text-4xl font-bold text-white mb-4">
+        Ready to Get Started?
+      </h2>
+      <p class="text-xl text-brand-100 mb-8">
+        Join businesses across Uzbekistan in building a sustainable future
+      </p>
+      <Button href="/contact" variant="secondary" size="lg">
+        Join the Waitlist
+      </Button>
+    </div>
+  </section>
+</BaseLayout>

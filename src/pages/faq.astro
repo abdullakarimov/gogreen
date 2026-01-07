@@ -1,0 +1,178 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Section from '../components/Section.astro';
+import { brand } from '../config/brand';
+---
+
+<BaseLayout 
+  title="FAQ"
+  description="Frequently asked questions about GoGreen's waste and recycling marketplace in Uzbekistan."
+>
+  <!-- Hero -->
+  <section class="bg-gradient-to-b from-brand-50 to-white py-16 md:py-20">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+      <h1 class="text-4xl md:text-5xl font-bold text-neutral-900 mb-4">
+        Frequently Asked Questions
+      </h1>
+      <p class="text-xl text-neutral-600">
+        Everything you need to know about using {brand.brandName}
+      </p>
+    </div>
+  </section>
+
+  <Section title="" class="bg-white">
+    <div class="max-w-3xl mx-auto space-y-8">
+      
+      <!-- Question 1 -->
+      <div class="border-b border-neutral-200 pb-6">
+        <h3 class="text-xl font-semibold text-neutral-900 mb-3">
+          What is {brand.brandName}?
+        </h3>
+        <p class="text-neutral-700">
+          {brand.brandName} is a B2B marketplace connecting waste generators (factories, shops, offices) with verified 
+          collectors and recyclers in Uzbekistan. We make waste management transparent, efficient, and traceable, 
+          supporting the circular economy (aylanma iqtisodiyot).
+        </p>
+      </div>
+
+      <!-- Question 2 -->
+      <div class="border-b border-neutral-200 pb-6">
+        <h3 class="text-xl font-semibold text-neutral-900 mb-3">
+          What types of waste (chiqindi) do you handle?
+        </h3>
+        <p class="text-neutral-700 mb-2">
+          We focus on recyclable materials:
+        </p>
+        <ul class="list-disc list-inside text-neutral-700 space-y-1 ml-4">
+          <li>Plastic (PET, HDPE, film)</li>
+          <li>Paper and cardboard</li>
+          <li>Metals (aluminum, steel, copper)</li>
+          <li>Glass (bottles, jars)</li>
+          <li>E-waste (computers, phones, electronics)</li>
+          <li>Textiles (fabric scraps, industrial textiles)</li>
+        </ul>
+        <p class="text-neutral-700 mt-2">
+          We do not handle hazardous waste, medical waste, or food waste at this time.
+        </p>
+      </div>
+
+      <!-- Question 3 -->
+      <div class="border-b border-neutral-200 pb-6">
+        <h3 class="text-xl font-semibold text-neutral-900 mb-3">
+          Which cities do you cover?
+        </h3>
+        <p class="text-neutral-700">
+          We're starting our pilot program in <strong>Tashkent and surrounding regions</strong>. We plan to expand 
+          to other major cities (Samarkand, Bukhara, Fergana Valley) based on pilot success and partner availability.
+        </p>
+      </div>
+
+      <!-- Question 4 -->
+      <div class="border-b border-neutral-200 pb-6">
+        <h3 class="text-xl font-semibold text-neutral-900 mb-3">
+          How does pricing work?
+        </h3>
+        <p class="text-neutral-700">
+          Pricing is market-based. Waste generators post materials and can set minimum prices or accept offers. 
+          Collectors submit bids based on material type, quantity, location, and market rates. Both parties see 
+          pricing upfront—no hidden fees. During the pilot phase, we're learning local price dynamics and will 
+          provide price guidance over time.
+        </p>
+      </div>
+
+      <!-- Question 5 -->
+      <div class="border-b border-neutral-200 pb-6">
+        <h3 class="text-xl font-semibold text-neutral-900 mb-3">
+          How do payments work?
+        </h3>
+        <p class="text-neutral-700">
+          Payment terms are agreed between generator and collector (e.g., cash on delivery, bank transfer after pickup, 
+          net-30 for regular partners). During the pilot, payments are handled directly between parties. 
+          In the future, we may integrate digital payment processing for added convenience and security.
+        </p>
+      </div>
+
+      <!-- Question 6 -->
+      <div class="border-b border-neutral-200 pb-6">
+        <h3 class="text-xl font-semibold text-neutral-900 mb-3">
+          How do I get started?
+        </h3>
+        <p class="text-neutral-700 mb-2">
+          <strong>For waste generators (businesses):</strong> Fill out the contact form to join the waitlist. 
+          We'll onboard you, verify your business, and help you post your first listing.
+        </p>
+        <p class="text-neutral-700">
+          <strong>For collectors/transporters/recyclers:</strong> Apply via the contact form with your business 
+          credentials, service area, and licenses. We'll verify and activate your account.
+        </p>
+      </div>
+
+      <!-- Question 7 -->
+      <div class="border-b border-neutral-200 pb-6">
+        <h3 class="text-xl font-semibold text-neutral-900 mb-3">
+          How do you verify partners?
+        </h3>
+        <p class="text-neutral-700">
+          All collectors, transporters, and recyclers must provide business registration documents, relevant licenses 
+          (waste handling permits), and contact information. We check credentials manually during the pilot. 
+          Partners are rated by clients, helping build trust and reputation over time.
+        </p>
+      </div>
+
+      <!-- Question 8 -->
+      <div class="border-b border-neutral-200 pb-6">
+        <h3 class="text-xl font-semibold text-neutral-900 mb-3">
+          What about data privacy and compliance?
+        </h3>
+        <p class="text-neutral-700">
+          We respect your data privacy. Business information and transaction records are used only for platform 
+          operations and compliance reporting. We follow Uzbekistan regulations on data handling and waste management. 
+          ESG reports are anonymized and aggregated unless you choose to share specific data.
+        </p>
+      </div>
+
+      <!-- Question 9 -->
+      <div class="border-b border-neutral-200 pb-6">
+        <h3 class="text-xl font-semibold text-neutral-900 mb-3">
+          Do you help with compliance and reporting?
+        </h3>
+        <p class="text-neutral-700">
+          Yes. The platform tracks waste tonnage, diversion rates, and recycling destinations—data you need for 
+          environmental compliance, ISO 14001 audits, and ESG reporting. You can export reports showing how much 
+          waste was diverted from landfills and the estimated environmental impact (CO₂ savings, resource conservation).
+        </p>
+      </div>
+
+      <!-- Question 10 -->
+      <!--<div class="border-b border-neutral-200 pb-6">
+        <h3 class="text-xl font-semibold text-neutral-900 mb-3">
+          What if I have a problem or need support?
+        </h3>
+        <p class="text-neutral-700">
+          Contact us at <a href={`mailto:${brand.email}`} class="text-brand-600 hover:underline">{brand.email}</a> or 
+          via <a href={brand.social.telegram} target="_blank" rel="noopener noreferrer" class="text-brand-600 hover:underline">Telegram</a>. 
+          During the pilot, we provide hands-on support to all users. As we scale, we'll build a help center and support ticketing system.
+        </p>
+      </div>-->
+
+    </div>
+  </Section>
+
+  <!-- Still have questions CTA -->
+  <section class="bg-brand-50 py-16">
+    <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+      <h2 class="text-3xl font-bold text-neutral-900 mb-4">
+        Still have questions?
+      </h2>
+      <p class="text-lg text-neutral-700 mb-8">
+        We're here to help. Reach out and we'll get back to you quickly.
+      </p>
+      <a 
+        href="/contact" 
+        class="inline-flex items-center justify-center px-6 py-3 text-base font-medium rounded-md text-white bg-brand-600 hover:bg-brand-700 transition-colors"
+      >
+        Contact Us
+      </a>
+    </div>
+  </section>
+</BaseLayout>

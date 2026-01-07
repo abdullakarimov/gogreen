@@ -1,0 +1,184 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Section from '../components/Section.astro';
+import FeatureCard from '../components/FeatureCard.astro';
+import Button from '../components/Button.astro';
+---
+
+<BaseLayout 
+  title="For Partners"
+  description="Join GoGreen as a collector, transporter, or recycler. Access consistent supply, optimize operations, and grow your business."
+>
+  <!-- Hero -->
+  <section class="bg-gradient-to-b from-brand-50 to-white py-16 md:py-20">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+      <h1 class="text-4xl md:text-5xl font-bold text-neutral-900 mb-4">
+        For Partners
+      </h1>
+      <p class="text-xl text-neutral-600">
+        Grow your waste collection or recycling business with verified listings and transparent operations
+      </p>
+    </div>
+  </section>
+
+  <!-- Partner Types -->
+  <Section title="Partner Categories" class="bg-white">
+    <div class="grid md:grid-cols-3 gap-8">
+      <FeatureCard
+        icon="🚛"
+        title="Collectors"
+        description="Independent collectors gathering recyclable materials from businesses. Get consistent pickup jobs and fair pricing."
+      />
+      <FeatureCard
+        icon="🚚"
+        title="Transporters"
+        description="Logistics companies moving waste from generators to sorting/recycling facilities. Optimize routes and capacity."
+      />
+      <FeatureCard
+        icon="♻️"
+        title="Recyclers"
+        description="Processing facilities that convert waste into secondary raw materials. Access quality feedstock with traceability."
+      />
+    </div>
+  </Section>
+
+  <!-- Benefits -->
+  <Section title="Why Partner with Us" class="bg-neutral-50">
+    <div class="grid md:grid-cols-2 gap-6">
+      <FeatureCard
+        icon="📋"
+        title="Consistent Supply"
+        description="Access a network of businesses with regular waste streams. No more hunting for materials."
+        iconBg="bg-blue-100"
+      />
+      <FeatureCard
+        icon="🗺️"
+        title="Route Optimization"
+        description="See all available pickups in your service area. Plan efficient routes to maximize daily capacity."
+        iconBg="bg-green-100"
+      />
+      <FeatureCard
+        icon="⭐"
+        title="Build Reputation"
+        description="Get rated by clients. Build a verified track record that attracts more business."
+        iconBg="bg-yellow-100"
+      />
+      <FeatureCard
+        icon="💼"
+        title="B2B Access"
+        description="Connect directly with factories, shops, and enterprises. Grow beyond informal networks."
+        iconBg="bg-purple-100"
+      />
+      <FeatureCard
+        icon="📊"
+        title="Business Insights"
+        description="Track your volumes, earnings, and performance over time. Make data-driven decisions."
+        iconBg="bg-red-100"
+      />
+      <FeatureCard
+        icon="🤝"
+        title="Fair Marketplace"
+        description="Transparent pricing based on market rates. No middlemen taking unfair cuts."
+        iconBg="bg-indigo-100"
+      />
+    </div>
+  </Section>
+
+  <!-- Requirements -->
+  <Section title="Partner Requirements" class="bg-white">
+    <div class="max-w-3xl mx-auto">
+      <p class="text-lg text-neutral-700 mb-8 text-center">
+        We verify all partners to ensure quality and trust in the marketplace
+      </p>
+      <div class="space-y-6">
+        <div class="bg-neutral-50 rounded-lg p-6">
+          <h3 class="text-xl font-semibold text-neutral-900 mb-3">✓ Verified Business</h3>
+          <p class="text-neutral-700">
+            Registered legal entity or sole proprietorship in Uzbekistan. Valid business licenses 
+            and permits for waste collection/recycling operations.
+          </p>
+        </div>
+        <div class="bg-neutral-50 rounded-lg p-6">
+          <h3 class="text-xl font-semibold text-neutral-900 mb-3">✓ Service Area</h3>
+          <p class="text-neutral-700">
+            Define your coverage area (cities/districts you serve). For transporters: available vehicle types and capacity. 
+            For recyclers: accepted material types and processing capabilities.
+          </p>
+        </div>
+        <div class="bg-neutral-50 rounded-lg p-6">
+          <h3 class="text-xl font-semibold text-neutral-900 mb-3">✓ Contact & Verification</h3>
+          <p class="text-neutral-700">
+            Valid phone number and email. For high-value materials or large volumes, may require proof of 
+            insurance and facility inspections (recyclers only).
+          </p>
+        </div>
+      </div>
+    </div>
+  </Section>
+
+  <!-- How It Works for Partners -->
+  <Section title="How It Works for Partners" class="bg-brand-50">
+    <div class="max-w-4xl mx-auto space-y-6">
+      <div class="flex gap-4">
+        <div class="flex-shrink-0 w-10 h-10 bg-brand-600 text-white rounded-full flex items-center justify-center font-bold">
+          1
+        </div>
+        <div>
+          <h3 class="text-lg font-semibold text-neutral-900 mb-1">Register & Verify</h3>
+          <p class="text-neutral-700">
+            Sign up with business details. Upload licenses and credentials. Get verified within 1-2 business days.
+          </p>
+        </div>
+      </div>
+      <div class="flex gap-4">
+        <div class="flex-shrink-0 w-10 h-10 bg-brand-600 text-white rounded-full flex items-center justify-center font-bold">
+          2
+        </div>
+        <div>
+          <h3 class="text-lg font-semibold text-neutral-900 mb-1">Browse Listings</h3>
+          <p class="text-neutral-700">
+            See available materials in your service area. Filter by type, quantity, location, and pickup schedule.
+          </p>
+        </div>
+      </div>
+      <div class="flex gap-4">
+        <div class="flex-shrink-0 w-10 h-10 bg-brand-600 text-white rounded-full flex items-center justify-center font-bold">
+          3
+        </div>
+        <div>
+          <h3 class="text-lg font-semibold text-neutral-900 mb-1">Submit Offers</h3>
+          <p class="text-neutral-700">
+            Bid on collections with your pricing and schedule. Clients review and accept the best fit.
+          </p>
+        </div>
+      </div>
+      <div class="flex gap-4">
+        <div class="flex-shrink-0 w-10 h-10 bg-brand-600 text-white rounded-full flex items-center justify-center font-bold">
+          4
+        </div>
+        <div>
+          <h3 class="text-lg font-semibold text-neutral-900 mb-1">Collect & Deliver</h3>
+          <p class="text-neutral-700">
+            Perform pickup on agreed schedule. Weigh materials, confirm quantities, and update status in the platform.
+          </p>
+        </div>
+      </div>
+      <div class="flex gap-4">
+        <div class="flex-shrink-0 w-10 h-10 bg-brand-600 text-white rounded-full flex items-center justify-center font-bold">
+          5
+        </div>
+        <div>
+          <h3 class="text-lg font-semibold text-neutral-900 mb-1">Get Paid & Rated</h3>
+          <p class="text-neutral-700">
+            Receive payment per agreed terms. Get rated by clients. Build reputation for future jobs.
+          </p>
+        </div>
+      </div>
+    </div>
+    <div class="mt-12 text-center">
+      <Button href="/contact" variant="primary" size="lg">
+        Become a Partner
+      </Button>
+    </div>
+  </Section>
+</BaseLayout>
