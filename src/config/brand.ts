@@ -30,6 +30,7 @@ export const brand = {
   social: {
     telegram: 'https://t.me/gogreen_uz',
     linkedin: 'https://linkedin.com/company/gogreen-uz',
+    developer: 'https://www.linkedin.com/in/abdulla-karimov/',
   },
   
   // Primary CTA
